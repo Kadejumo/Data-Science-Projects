@@ -128,12 +128,11 @@ jupyter notebook fetal_health_logistic_regression.ipynb
 └── README.md
 ```
 
-## Tools
+##Tools used are:
 
 Python (pandas, NumPy, Scikit-learn, Matplotlib, Seaborn), Jupyter, JavaScript, HTML/CSS, Claude (LLM)
 
-## Author
 
-**Kemi Lea Adejumo**, MS Data Science · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · kemiadejumo20@gmail.com
 
-*For educational purposes only; this is not a medical device.*
+##Kemi Lea Adejumo**, MS Data Science . kemiadejumo20@gmail.com
+
